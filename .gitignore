@@ -1,0 +1,31 @@
+﻿# Credentials
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+# Testing and coverage
+.pytest_cache/
+.coverage
+htmlcov/
+coverage.xml
+test-results.xml
+# Database
+*.duckdb
+*.duckdb.wal
+# Confidential dataset
+data/*
+!data/README.md
+# Detailed evaluation records
+evaluation/**/results.csv
+evaluation/**/golden_questions.json
+# IDE
+.vscode/
+.idea/
+# OS files
+.DS_Store
+Thumbs.db
